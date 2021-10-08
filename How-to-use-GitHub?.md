@@ -16,6 +16,7 @@
 
 # Issue
 If you find some bugs, errors, misuses, new features you suggested to have, or anything you want to discuss
+
 Just post them in "Issue" and apply labels
 ## Fixing Bugs Reported in Issue
 When committing the code, tag the issue in the commit message like:
