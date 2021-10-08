@@ -7,7 +7,7 @@
 5. Check if it's okay to merge the branch
 6. The pull request has been received, your code is now in the main branch!
 ## If you DON'T have the permission of the Repository
-1. Fork the Repository which you want to edit
+1. Fork the repository which you want to edit
 2. Commit your changes to the repository you forked (in your account)
 3. Require Testing of the repository
 4. If the test passed, make a new pull request to the repository which was forked by you
